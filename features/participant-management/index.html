@@ -1,0 +1,1543 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="User guide for VOÏA, the conversational Voice of Client platform for B2B.">
+      
+      
+        <meta name="author" content="VOÏA Platform">
+      
+      
+        <link rel="canonical" href="https://voia-docs.rivvalue.com/features/participant-management/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../accounts/">
+      
+      
+        
+          <link rel="alternate" href="./" hreflang="en">
+        
+          <link rel="alternate" href="../../fr/features/participant-management/" hreflang="fr">
+        
+      
+      
+      <link rel="icon" href="../../assets/logo.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Participants - VOÏA Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Karla:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Karla";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../custom.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#participants" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="VOÏA Documentation" class="md-header__button md-logo" aria-label="VOÏA Documentation" data-md-component="logo">
+      
+  <img src="../../assets/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            VOÏA Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Participants
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Select language">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="./" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../fr/features/participant-management/" hreflang="fr" class="md-select__link">
+              Français
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../overview/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Overview
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Getting Started
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+  Features
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../licenses/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Licenses
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="VOÏA Documentation" class="md-nav__button md-logo" aria-label="VOÏA Documentation" data-md-component="logo">
+      
+  <img src="../../assets/logo.png" alt="logo">
+
+    </a>
+    VOÏA Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Features
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Features
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    All Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Participants
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Participants
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#import-a-file-from-your-crm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Import a File from Your CRM
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Import a File from Your CRM">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-the-file-must-contain" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What the file must contain
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#import-step-by-step" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Import step by step
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#read-the-check-page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Read the check page
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#decide-on-the-uncertain-rows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Decide on the uncertain rows
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-an-import-never-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What an import never does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#if-the-file-contradicts-itself" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        If the file contradicts itself
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-add-the-crm-identifier" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why add the CRM identifier
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#add-one-participant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Add One Participant
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Add One Participant">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#role-and-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Role and function
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#search-and-filter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Search and Filter
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#edit-several-participants" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Edit Several Participants
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-participant-profile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Participant Profile
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#change-or-delete-a-participant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Change or Delete a Participant
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../accounts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accounts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../campaign-management/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Campaigns
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../campaign-survey-settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configuring Conversations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ai-survey-intelligence/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Conversations and Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../communication/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Emails and Invitations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../analytics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Analyses
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../qbr/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QBR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-export/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Export
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../branding/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Brand
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../user-management/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Users and Roles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../security/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Privacy and Activity Trail
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../support/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Support
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../licenses/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Licenses
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#import-a-file-from-your-crm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Import a File from Your CRM
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Import a File from Your CRM">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-the-file-must-contain" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What the file must contain
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#import-step-by-step" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Import step by step
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#read-the-check-page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Read the check page
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#decide-on-the-uncertain-rows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Decide on the uncertain rows
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-an-import-never-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What an import never does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#if-the-file-contradicts-itself" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        If the file contradicts itself
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-add-the-crm-identifier" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why add the CRM identifier
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#add-one-participant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Add One Participant
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Add One Participant">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#role-and-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Role and function
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#search-and-filter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Search and Filter
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#edit-several-participants" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Edit Several Participants
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-participant-profile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Participant Profile
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#change-or-delete-a-participant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Change or Delete a Participant
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="participants">Participants<a class="headerlink" href="#participants" title="Permanent link">&para;</a></h1>
+<p>A participant is a person you can invite to a campaign. Each one belongs to an account, which is your client company.</p>
+<hr />
+<h2 id="import-a-file-from-your-crm">Import a File from Your CRM<a class="headerlink" href="#import-a-file-from-your-crm" title="Permanent link">&para;</a></h2>
+<p>Export your contacts from your CRM as CSV and give VOÏA the file as it is. You do not have to rename the columns or change their order.</p>
+<h3 id="what-the-file-must-contain">What the file must contain<a class="headerlink" href="#what-the-file-must-contain" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Information</th>
+<th>Required</th>
+<th>Good to know</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Email</td>
+<td>Yes</td>
+<td></td>
+</tr>
+<tr>
+<td>Name</td>
+<td>Yes</td>
+<td>In one column, or in two: first name and last name</td>
+</tr>
+<tr>
+<td>Account</td>
+<td>Yes</td>
+<td>The company this person works for</td>
+</tr>
+<tr>
+<td>CRM identifier</td>
+<td>No</td>
+<td>The number of the <strong>contact</strong>, not the one of its account</td>
+</tr>
+<tr>
+<td>Role</td>
+<td>No</td>
+<td>The job title. It tells decision-makers apart.</td>
+</tr>
+<tr>
+<td>Function</td>
+<td>No</td>
+<td>For example: Finance, Cardiologist, Store Manager</td>
+</tr>
+<tr>
+<td>Region, Language, Years as a customer</td>
+<td>No</td>
+<td></td>
+</tr>
+<tr>
+<td>Tier, Commercial value, Industry</td>
+<td>No</td>
+<td>They apply to the whole account</td>
+</tr>
+</tbody>
+</table>
+<p>The other columns of your file are ignored.</p>
+<p>VOÏA accepts:</p>
+<ul>
+<li>CSV files up to 5 MB, separated by commas, semicolons or tabs;</li>
+<li>files saved by Excel in French, with their accents;</li>
+<li>amounts written in different ways, such as <code>1 000 $</code> or <code>$1,000.50</code>.</li>
+</ul>
+<p>An Excel workbook (<code>.xlsx</code>) is not accepted. In Excel, save it as CSV first.</p>
+<p>No file at hand? <strong>Download CSV Template</strong> gives you an example to fill in.</p>
+<h3 id="import-step-by-step">Import step by step<a class="headerlink" href="#import-step-by-step" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Open <strong>Participants</strong> and click <strong>Bulk Upload</strong>.</li>
+<li>Choose your file, then click <strong>Check the file</strong>.</li>
+<li><strong>Columns of your file:</strong> VOÏA proposes which column gives each piece of information, with an example from each. Correct the proposal if needed, then click <strong>Continue</strong>.</li>
+<li><strong>Values of your file:</strong> if your file has tiers, industries or languages that VOÏA does not know, say what each one means, or choose <strong>Do not import this value</strong>.</li>
+<li><strong>Check before importing:</strong> read what will change, make the decisions requested, then click <strong>Confirm Import</strong>.</li>
+</ol>
+<p>The import continues in the background. You receive a notification when it is done.</p>
+<p>VOÏA remembers the columns and the values you chose, for all the users of your VOÏA account. At the next import, steps 3 and 4 appear only if the file contains something new. To correct a choice, open <strong>How your file was read</strong> at the bottom of the check page, then click <strong>Change the columns or the values</strong>.</p>
+<h3 id="read-the-check-page">Read the check page<a class="headerlink" href="#read-the-check-page" title="Permanent link">&para;</a></h3>
+<p>Nothing is saved until you confirm. If you leave the page, your directory stays as it was.</p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>What it shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>New participants</strong></td>
+<td>The people who will be added</td>
+</tr>
+<tr>
+<td><strong>Participants that will be updated</strong></td>
+<td>Each change, with the value before and after</td>
+</tr>
+<tr>
+<td><strong>Unchanged</strong></td>
+<td>The number of people already up to date</td>
+</tr>
+<tr>
+<td><strong>Probable duplicates</strong></td>
+<td>Same name and same account as someone you have, with another email</td>
+</tr>
+<tr>
+<td><strong>Listed under another account</strong></td>
+<td>People you have in one account and the file puts in another</td>
+</tr>
+<tr>
+<td><strong>Account values that will change</strong></td>
+<td>Tier, commercial value or industry, before and after</td>
+</tr>
+<tr>
+<td><strong>Missing from the file</strong></td>
+<td>People you have in the accounts of this file, but who are not in it</td>
+</tr>
+<tr>
+<td><strong>Values that could not be read</strong></td>
+<td>An unclear amount, for example. The rest of the row is imported.</td>
+</tr>
+<tr>
+<td><strong>Rows that will not be imported</strong></td>
+<td>A repeated email or a required value missing</td>
+</tr>
+</tbody>
+</table>
+<h3 id="decide-on-the-uncertain-rows">Decide on the uncertain rows<a class="headerlink" href="#decide-on-the-uncertain-rows" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Probable duplicate:</strong> choose <strong>Do not import</strong>, <strong>Same person: replace the email</strong> or <strong>Add as a new participant</strong>. Without a decision, the row is not imported. When the known email has a history, it may not be replaceable.</li>
+<li><strong>Listed under another account:</strong> choose <strong>Change nothing</strong> or <strong>Move to the account in the file</strong>. Without a decision, nothing changes.</li>
+<li><strong>Functions not in your directory:</strong> import them as written, or skip the row.</li>
+</ul>
+<h3 id="what-an-import-never-does">What an import never does<a class="headerlink" href="#what-an-import-never-does" title="Permanent link">&para;</a></h3>
+<ul>
+<li>An empty cell erases nothing.</li>
+<li>A participant missing from the file is never removed.</li>
+<li>The answers of past campaigns do not change.</li>
+</ul>
+<h3 id="if-the-file-contradicts-itself">If the file contradicts itself<a class="headerlink" href="#if-the-file-contradicts-itself" title="Permanent link">&para;</a></h3>
+<p>If two rows give different values for the same account, such as two tiers, VOÏA lists them under <strong>Values that contradict each other</strong> and you cannot confirm. Correct the file, then check it again.</p>
+<p>A new participant whose account is not recognized with certainty is added without an account. Open their record to choose it.</p>
+<h3 id="why-add-the-crm-identifier">Why add the CRM identifier<a class="headerlink" href="#why-add-the-crm-identifier" title="Permanent link">&para;</a></h3>
+<p>With the identifier of the contact, VOÏA recognizes a person even when their email changes. The new email replaces the old one, and the person keeps their campaigns and their score. VOÏA keeps the known email, and says why, when:</p>
+<ul>
+<li>a conversation is in progress;</li>
+<li>older answers are linked only by that email;</li>
+<li>the new address does not match the email domain of the account.</li>
+</ul>
+<p>If the identifier belongs to one participant and the email to another, the row is not imported.</p>
+<hr />
+<h2 id="add-one-participant">Add One Participant<a class="headerlink" href="#add-one-participant" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Click <strong>Add Participant</strong>.</li>
+<li>Enter the email, the full name and the company. If you choose an account you already have, VOÏA shows how many contacts it has and what is missing.</li>
+<li>Add the role, function, region, language and tenure if you know them.</li>
+<li>Click <strong>Create Participant</strong>.</li>
+</ol>
+<p>The tier, industry and commercial value belong to the account. They are read-only here: change them in <a href="../accounts/">Accounts</a>.</p>
+<h3 id="role-and-function">Role and function<a class="headerlink" href="#role-and-function" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Role</strong> is the level of responsibility: C-Level Executive, VP / Director, Manager, Team Lead, End User or Other. It tells VOÏA who the decision-makers are and guides its questions. In an imported file, the role can be a real job title, such as "Director of Operations".</li>
+<li><strong>Function</strong> is the profession or field, such as Nurse or Plant Operator. It makes the questions more specific and adds a <strong>By Function</strong> breakdown to your analyses.</li>
+</ul>
+<hr />
+<h2 id="search-and-filter">Search and Filter<a class="headerlink" href="#search-and-filter" title="Permanent link">&para;</a></h2>
+<p>The top of the page shows the number of participants and accounts, the decision-makers and the participants without a role.</p>
+<p>Search by name, email or account. <strong>Advanced filters</strong> also offers contacts of the account (<strong>To complete</strong> or <strong>Goal reached</strong>), role, region, tier, language, tenure and function.</p>
+<hr />
+<h2 id="edit-several-participants">Edit Several Participants<a class="headerlink" href="#edit-several-participants" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Select up to 50 participants.</li>
+<li>Click <strong>Bulk Edit</strong>.</li>
+<li>Check the fields to change, then click <strong>Apply Changes</strong>.</li>
+</ol>
+<p>The account cannot be changed in bulk.</p>
+<hr />
+<h2 id="the-participant-profile">The Participant Profile<a class="headerlink" href="#the-participant-profile" title="Permanent link">&para;</a></h2>
+<p>Click <strong>Open profile</strong> to see the account, the role, the participation and <strong>Loyalty by campaign</strong>: one score per campaign and the change between them. For an anonymous campaign, the profile only shows that an answer exists.</p>
+<hr />
+<h2 id="change-or-delete-a-participant">Change or Delete a Participant<a class="headerlink" href="#change-or-delete-a-participant" title="Permanent link">&para;</a></h2>
+<p>Once a participant has a history (a response, a campaign or an email sent), their email is locked in the edit form and they cannot be deleted. The import can still update the email of a person recognized by the CRM identifier.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 VOÏA - By Rivvalue inc.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://rivvalue.com/voia" target="_blank" rel="noopener" title="VOÏA, conversational Voice of Client platform for B2B, by Rivvalue inc." class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M351.9 280H161c2.9 64.5 17.2 123.9 37.5 167.4 11.4 24.5 23.7 41.8 35.1 52.4 11.2 10.5 18.9 12.2 22.9 12.2s11.7-1.7 22.9-12.2c11.4-10.6 23.7-28 35.1-52.4 20.3-43.5 34.6-102.9 37.5-167.4zm-191-48h190.9c-2.8-64.5-17.1-123.9-37.4-167.4-11.4-24.4-23.7-41.8-35.1-52.4C268.1 1.7 260.4 0 256.4 0s-11.7 1.7-22.9 12.2c-11.4 10.6-23.7 28-35.1 52.4-20.3 43.5-34.6 102.9-37.5 167.4m-48 0c3.5-85.6 25.6-165.1 57.9-217.3C78.7 47.3 10.9 131.2 1.5 232zM1.5 280c9.4 100.8 77.2 184.7 169.3 217.3-32.3-52.2-54.4-131.7-57.9-217.3zm398.4 0c-3.5 85.6-25.6 165.1-57.9 217.3 92.1-32.7 159.9-116.5 169.3-217.3zm111.4-48C501.9 131.2 434.1 47.3 342 14.7c32.3 52.2 54.4 131.7 57.9 217.3z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
