@@ -29,7 +29,7 @@
       
       
       <link rel="icon" href="../../../assets/logo.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -61,7 +61,7 @@
     
       <link rel="stylesheet" href="../../../custom.css">
     
-    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -963,6 +963,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../maintenance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Maintenance planifiée
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../support/" class="md-nav__link">
         
   
@@ -1226,8 +1254,10 @@
 <h3 id="reglages-des-conversations">Réglages des conversations<a class="headerlink" href="#reglages-des-conversations" title="Permanent link">&para;</a></h3>
 <ul>
 <li><strong>Nombre maximal de questions :</strong> de 3 à 50, 8 par défaut. Une conversation courte se termine plus facilement.</li>
+<li><strong>Relances par thème :</strong> à 2, la valeur par défaut, VOÏA s’adapte au rôle du participant. Un autre nombre, de 1 à 5, s’applique à tout le monde.</li>
 <li><strong>Thèmes prioritaires :</strong> les thèmes que VOÏA aborde en premier. Le <strong>NPS</strong> vient toujours au début et ne peut pas être retiré.</li>
 <li><strong>Thèmes facultatifs :</strong> les thèmes que VOÏA aborde s’il lui reste des questions.</li>
+<li><strong>Description d’un thème :</strong> à côté de chaque thème, écrivez en quelques mots ce que vous voulez apprendre. VOÏA en tient compte dans ses questions.</li>
 <li><strong>Message de fin :</strong> le dernier message de la conversation, de 1 000 caractères au plus.</li>
 </ul>
 <p>Les thèmes offerts sont l’ancienneté de la relation, la qualité du produit, la valeur du produit, la qualité du support, la qualité des services professionnels, le rapport qualité-prix, l’expérience utilisateur, la satisfaction globale, les suggestions d’amélioration, les demandes de fonctionnalités et les autres commentaires.</p>
@@ -1253,7 +1283,7 @@
 <tbody>
 <tr>
 <td><strong>Produit visé</strong></td>
-<td>La description du produit ou service et les clients cibles</td>
+<td>Le produit sur lequel porte la campagne, la description du produit ou service et les clients cibles</td>
 </tr>
 <tr>
 <td><strong>Secteur et thèmes</strong></td>
@@ -1261,11 +1291,11 @@
 </tr>
 <tr>
 <td><strong>Rythme de la conversation</strong></td>
-<td>Le nombre maximal de questions</td>
+<td>Le nombre maximal de questions et de relances par thème</td>
 </tr>
 <tr>
 <td><strong>Choix des thèmes</strong></td>
-<td>Les thèmes abordés en premier et les thèmes facultatifs</td>
+<td>Les thèmes abordés en premier, les thèmes facultatifs et leur description</td>
 </tr>
 <tr>
 <td><strong>Personas</strong></td>
@@ -1274,6 +1304,10 @@
 <tr>
 <td><strong>Personnalisation</strong></td>
 <td>Le message affiché au participant à la fin de la conversation</td>
+</tr>
+<tr>
+<td><strong>Consignes pour cette campagne</strong></td>
+<td>Ce que VOÏA doit respecter dans chaque question, par exemple un mot à éviter. Vos consignes s’ajoutent à celles de VOÏA</td>
 </tr>
 </tbody>
 </table>

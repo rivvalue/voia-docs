@@ -29,7 +29,7 @@
       
       
       <link rel="icon" href="../../../assets/logo.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -61,7 +61,7 @@
     
       <link rel="stylesheet" href="../../../custom.css">
     
-    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -705,6 +705,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Résumé exécutif">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#comparer-deux-campagnes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comparer deux campagnes
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -957,6 +974,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../maintenance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Maintenance planifiée
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../support/" class="md-nav__link">
         
   
@@ -1046,6 +1091,23 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Résumé exécutif">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#comparer-deux-campagnes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comparer deux campagnes
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1167,12 +1229,49 @@
 <ul>
 <li><strong>Vue d’ensemble des indicateurs de campagne :</strong> réponses, NPS, entreprises, risques critiques et notes, une ligne par campagne.</li>
 <li><strong>Voir les tendances :</strong> l’évolution de ces chiffres d’une campagne à l’autre.</li>
-<li><strong>Comparaison des campagnes :</strong> choisissez deux campagnes pour comparer leurs chiffres, puis chaque compte. Un compte peut être en progrès, stable, en recul, nouveau ou perdu.</li>
+<li><strong>Comparaison des campagnes :</strong> choisissez deux campagnes pour comparer leurs chiffres, puis chaque compte.</li>
 </ul>
+<h3 id="comparer-deux-campagnes">Comparer deux campagnes<a class="headerlink" href="#comparer-deux-campagnes" title="Permanent link">&para;</a></h3>
+<p>Les deux campagnes doivent avoir des réponses. Pour chaque compte, VOÏA montre l’équilibre entre les risques et les occasions, le NPS avant et après, et le nombre de réponses. Les comptes à regarder en premier sont en haut.</p>
+<table>
+<thead>
+<tr>
+<th>Statut</th>
+<th>Ce que cela veut dire</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Dégradé</strong></td>
+<td>Il y a plus de risques, ou l’équilibre s’est détérioré</td>
+</tr>
+<tr>
+<td><strong>À surveiller</strong></td>
+<td>Les risques et les occasions semblent stables ou meilleurs, mais le NPS baisse nettement</td>
+</tr>
+<tr>
+<td><strong>Amélioré</strong></td>
+<td>Il y a moins de risques, plus d’occasions, ou un meilleur équilibre</td>
+</tr>
+<tr>
+<td><strong>Nouveau</strong></td>
+<td>Le compte a répondu à la deuxième campagne seulement</td>
+</tr>
+<tr>
+<td><strong>Absent</strong></td>
+<td>Le compte a répondu à la première campagne seulement</td>
+</tr>
+<tr>
+<td><strong>Stable</strong></td>
+<td>Aucun changement notable</td>
+</tr>
+</tbody>
+</table>
+<p>Cliquez sur un statut pour ne voir que ces comptes. Un écart de NPS en gris repose sur trop peu de réponses : lisez-le avec prudence.</p>
 <hr />
 <h2 id="analyse-de-la-campagne">Analyse de la campagne<a class="headerlink" href="#analyse-de-la-campagne" title="Permanent link">&para;</a></h2>
 <p>Choisissez une campagne en haut de la page. Pour une campagne active, les résultats s’enrichissent avec les réponses ; <strong>Actualiser les données</strong> met la page à jour. Pour une campagne terminée, vous voyez les résultats enregistrés à sa fermeture.</p>
-<p>La page a six onglets.</p>
+<p>La page a six onglets. Quand vous revenez sur la page, vous retrouvez le dernier onglet consulté.</p>
 <h3 id="vue-densemble">Vue d’ensemble<a class="headerlink" href="#vue-densemble" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Le NPS, le nombre de réponses, le taux de réponse et les entreprises qui ont répondu</li>
@@ -1186,7 +1285,7 @@
 <h3 id="ce-que-disent-vos-clients">Ce que disent vos clients<a class="headerlink" href="#ce-que-disent-vos-clients" title="Permanent link">&para;</a></h3>
 <ul>
 <li><strong>Extraits marquants :</strong> des citations représentatives</li>
-<li><strong>Exploration par thème :</strong> cliquez sur un thème pour lire les réponses correspondantes</li>
+<li><strong>Exploration par thème :</strong> cliquez sur un thème pour lire les réponses correspondantes. <strong>Voir tous les verbatims</strong> ouvre la liste complète, à filtrer par sentiment. Chaque extrait est choisi parce qu’il parle du thème ; sinon, il porte la mention <strong>Extrait général de la réponse</strong></li>
 <li><strong>Associations de thèmes :</strong> les thèmes plus fréquents chez les détracteurs, par niveau</li>
 <li><strong>Demandes de fonctionnalités :</strong> ce que demandent vos clients</li>
 <li><strong>Co-occurrence des thèmes :</strong> les thèmes évoqués ensemble dans une même réponse</li>
@@ -1232,7 +1331,7 @@
 </table>
 <p>Plus vous invitez de personnes et plus elles répondent, plus la confiance monte.</p>
 <p>L’avis des décideurs compte davantage dans les risques et les occasions.</p>
-<p>Passez de <strong>Liste</strong> à <strong>Matrice</strong> pour placer les comptes sur deux axes, comme le NPS, le ratio de santé et le niveau.</p>
+<p>Passez de <strong>Liste</strong> à <strong>Matrice</strong> pour placer les comptes sur deux axes, parmi le NPS, le ratio de santé et le niveau. La taille d’une bulle suit l’ARR. Un nombre sur une bulle indique combien de comptes se trouvent au même endroit : cliquez dessus pour les voir. <strong>Comment lire ce graphique</strong>, sous la matrice, donne la légende complète.</p>
 <p>Ouvrez un compte pour lire son évaluation et ses réponses.</p>
 <h3 id="levier-de-croissance">Levier de croissance<a class="headerlink" href="#levier-de-croissance" title="Permanent link">&para;</a></h3>
 <p>VOÏA classe chaque compte selon son NPS relationnel, de la relation la plus fragile à la plus solide :</p>
